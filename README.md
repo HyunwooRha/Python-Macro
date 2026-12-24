@@ -33,7 +33,7 @@ Available commands:
 | `macro.move_mouse_rel(dx, dy)` | Move relative to current position |
 | `macro.keystroke(key)` | Press + release (add `_down`/`_up` to hold) |
 | `macro.wait(n)` | Wait `n` ms + universal delay |
-| `macro.tap(key, delay)` | Press, hold universal + `delay` ms, release |
+| `macro.hold(key, delay)` | Press, hold universal + `delay` ms, release |
 
 Keys can be mouse buttons (`"mouse_left"`, `"mouse_right"`, `"mouse_middle"`)
 or keyboard keys (`"f8"`, `"space"`, `"enter"`, `"a"`, `"ctrl"`, ...).
